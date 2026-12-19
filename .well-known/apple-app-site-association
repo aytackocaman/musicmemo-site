@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["2QF39UZMSW.com.musicmemo.musicMemo"],
+        "appIDs": ["FB5MU2BS8D.com.pinarbulbul.musicmemo"],
         "components": [
           { "/": "/join*", "comment": "Game invite links" }
         ]
